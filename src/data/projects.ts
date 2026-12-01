@@ -5,6 +5,8 @@ export interface Project {
   tag: string;
   title: string;
   description: string;
+  /** Short role description shown on the card */
+  role?: string;
   /** Live site URL — used for title/image link and "explore" CTA. Optional. */
   siteHref?: string;
   /** GitHub repo URL — always shown in footer. */
@@ -22,8 +24,9 @@ export const projects: Project[] = [
     slug: "sackar-atlas",
     tag: "data · history",
     title: "Sackar Atlas",
+    role: "product owner · AI pipeline designer · editorial lead",
     description:
-      "Making the 2023 NSW Special Commission of Inquiry into LGBTIQ hate crimes navigable — cases, locations, people, and events from the public record.",
+      "Making the 2023 NSW Special Commission of Inquiry into LGBTIQ hate crimes navigable. AI-assisted extraction pipeline with a confidence ladder and paragraph-level citations — every case human-reviewed before it publishes.",
     siteHref: "https://sackar-atlas.bitsloppy.com",
     githubHref: "https://github.com/bitsloppy/sackar-atlas",
     accent: "#7c3aed",
@@ -35,8 +38,9 @@ export const projects: Project[] = [
     slug: "curriculum-remix",
     tag: "data · education",
     title: "Curriculum Remix",
+    role: "sole builder",
     description:
-      "NSW curriculum data reimagined. Scraping and remixing NESA's curriculum framework into something you can actually navigate.",
+      "The same dataset behind curriculum.nsw.edu.au rebuilt as a browsable interface — 88 syllabuses, filterable by learning area, stage, and course type.",
     siteHref: "https://curriculum-remix.bitsloppy.com",
     githubHref: "https://github.com/bitsloppy/curriculum-remix",
     accent: "#3a9874",
@@ -49,8 +53,9 @@ export const projects: Project[] = [
     slug: "aus-gov-style-rules",
     tag: "ai · reference",
     title: "AGSM Rules",
+    role: "sole designer and builder",
     description:
-      "The Australian Government Style Manual compiled as 270 portable, AI-native rules. YAML, JSON, and prompt-ready formats.",
+      "The Australian Government Style Manual compiled as 270 portable, AI-native rules — structured by what each check actually requires. YAML, JSON, and prompt-ready formats.",
     githubHref: "https://github.com/bitsloppy/aus-gov-style-rules",
     accent: "#4a6b8c",
     bgColor: "#23405a",

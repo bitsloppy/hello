@@ -11,7 +11,7 @@ const STATUS_LABELS: Record<string, string> = {
 };
 
 export default function ProjectCard({ project }: { project: Project }) {
-  const { tag, title, description, accent, bgColor, status, image, siteHref, githubHref, releasedAt } =
+  const { tag, title, description, role, accent, bgColor, status, image, siteHref, githubHref, releasedAt } =
     project;
 
   const primaryHref = siteHref ?? githubHref;
@@ -59,6 +59,7 @@ export default function ProjectCard({ project }: { project: Project }) {
         <a href={primaryHref} {...ext} className={styles.titleLink}>
           <strong className={styles.title}>{title}</strong>
         </a>
+        {role && <span className={styles.role}>&#47;&#47; {role}</span>}
         <p className={styles.desc}>{description}</p>
         {releasedAt && (
           <span className={styles.released}>{"//"} released {releasedAt}</span>
