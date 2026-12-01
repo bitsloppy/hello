@@ -24,10 +24,10 @@ const courierPrime = Courier_Prime({
 
 export const metadata: Metadata = {
   title: "Bit Sloppy",
-  description: "AI pipeline design, data architecture, and front-end builds using public data and open source tools.",
+  description: "Using public data and AI tools to create cool projects.",
   openGraph: {
     title: "Bit Sloppy",
-    description: "AI pipeline design, data architecture, and front-end builds using public data and open source tools.",
+    description: "Using public data and AI tools to create cool projects.",
     url: "https://bitsloppy.com",
     siteName: "Bit Sloppy",
   },
