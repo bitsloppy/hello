@@ -55,7 +55,7 @@ export const projects: Project[] = [
     title: "AGSM Rules",
     role: "sole designer and builder",
     description:
-      "The Australian Government Style Manual compiled as 270 portable, AI-native rules — structured by what each check actually requires. As AI drafting embeds in professional work, shared standards matter: either outputs quietly diverge from the guide, or every team reinvents its own prompt. Three formats from paste-into-prompt quickstart to full pipeline kit.",
+      "The Australian Government Style Manual compiled as 270 portable, AI-native rules — structured by what each check actually requires. Three formats, from paste-into-prompt quickstart to full pipeline kit.",
     githubHref: "https://github.com/bitsloppy/aus-gov-style-rules",
     accent: "#4a6b8c",
     bgColor: "#23405a",
