@@ -29,20 +29,6 @@ export default function Home() {
         <span className={styles.pixelRule}>[ PUBLIC DATA · AI TOOLS · OPEN SOURCE ]</span>
       </header>
 
-      {/* ── PHILOSOPHY ── */}
-      <section className={styles.philosophy} aria-label="Approach">
-        <span className={styles.philosophyLabel}>&#47;&#47; APPROACH</span>
-        <p className={styles.philosophyText}>
-          Label what AI generates. Build in human review before anything publishes.
-          Don&apos;t add features until the data foundation is solid enough to be safe.
-        </p>
-        <p className={styles.philosophyText}>
-          Inaccurate data doesn&apos;t just produce a wrong answer — it produces a confident
-          wrong answer at scale. Getting the foundation right first is the governance step,
-          not the preliminary one.
-        </p>
-      </section>
-
       {/* ── PROJECTS ── */}
       <p className={styles.sectionLabel}>&#47;&#47; PROJECTS</p>
 
