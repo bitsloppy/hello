@@ -40,6 +40,9 @@ export default function Home() {
       <footer className={styles.footer}>
         <span className={styles.footerSig}>BITSLOPPY.COM &#47;&#47; HANDCRAFTED WITH PUBLIC DATA</span>
         <span className={styles.footerSig}>MIT LICENSE</span>
+        <small className={styles.footerCredit}>
+          &#47;&#47; IMAGES: Mitchell Library, State Library of New South Wales and Courtesy SEARCH Foundation. CC BY 4.0
+        </small>
       </footer>
     </>
   );
