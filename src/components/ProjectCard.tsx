@@ -49,6 +49,12 @@ export default function ProjectCard({ project }: { project: Project }) {
               <span className={styles.statusDot} aria-hidden />
             )}
             <span>{STATUS_LABELS[status]}</span>
+            {releasedAt && (
+              <>
+                <span className={styles.badgeSep} aria-hidden>·</span>
+                <span>{releasedAt}</span>
+              </>
+            )}
           </div>
         </div>
       </a>
@@ -61,9 +67,7 @@ export default function ProjectCard({ project }: { project: Project }) {
         </a>
         {role && <span className={styles.role}>&#47;&#47; {role}</span>}
         <p className={styles.desc}>{description}</p>
-        {releasedAt && (
-          <span className={styles.released}>{"//"} released {releasedAt}</span>
-        )}
+
       </div>
 
       {/* ── Footer slot: explore (if site) + github ── */}
