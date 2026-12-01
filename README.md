@@ -1,6 +1,6 @@
 # hello
 
-Vibe coding using public data and AI tools to create cool projects. It's a bit sloppy_
+Using public data and AI tools to create cool projects. It's a bit sloppy_
 
 ```
 .########..####.########.....######..##........#######..########..########..##....##
