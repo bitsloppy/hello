@@ -40,7 +40,7 @@ export const projects: Project[] = [
     title: "Curriculum Remix",
     role: "sole builder",
     description:
-      "The same dataset behind curriculum.nsw.edu.au rebuilt as a browsable interface — 88 syllabuses, filterable by learning area, stage, and course type. NSW teachers use this data daily, including at schools like Pymble. Understanding how the curriculum works at the data level matters when you\u2019re trying to help educators get more out of it.",
+      "The dataset behind curriculum.nsw.edu.au rebuilt as a browsable outcomes interface. 88 syllabuses, filterable by learning area, stage, and course type. Includes a course description summary table to support school administrative staff.",
     siteHref: "https://curriculum-remix.bitsloppy.com",
     githubHref: "https://github.com/bitsloppy/curriculum-remix",
     accent: "#3a9874",
