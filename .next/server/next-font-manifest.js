@@ -1,1 +1,0 @@
-self.__NEXT_FONT_MANIFEST='{"pages":{},"app":{"/Users/anna/code/hello/src/app/layout":["static/media/111c93f1bc244164-s.p.woff2","static/media/828e2958d60bafae-s.p.woff2","static/media/cd21efaca8026c00-s.p.woff2","static/media/966913bad25267a8-s.p.woff2","static/media/639374ab47fad2bb-s.p.woff2"]},"appUsingSizeAdjust":true,"pagesUsingSizeAdjust":false}';

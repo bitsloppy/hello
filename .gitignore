@@ -1,3 +1,13 @@
+# dependencies
 node_modules/
-.vercel
+
+# build output — built by CI, never committed
+.next/
+out/
+
+# env files
 .env*.local
+
+# editor / OS
+.DS_Store
+*.sublime-workspace
