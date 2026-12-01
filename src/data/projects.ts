@@ -26,7 +26,7 @@ export const projects: Project[] = [
     title: "Sackar Atlas",
     role: "product owner · AI pipeline designer · editorial lead",
     description:
-      "Making the 2023 NSW Special Commission of Inquiry into LGBTIQ hate crimes navigable. AI-assisted extraction pipeline with a confidence ladder and paragraph-level citations — every case human-reviewed before it publishes.",
+      "Making the 2023 NSW Special Commission of Inquiry into LGBTIQ hate crimes navigable. AI-assisted extraction pipeline with paragraph-level citations — building the public record LGBTIQ organisations will need as the Commission\u2019s recommendations are implemented.",
     siteHref: "https://sackar-atlas.bitsloppy.com",
     githubHref: "https://github.com/bitsloppy/sackar-atlas",
     accent: "#7c3aed",
